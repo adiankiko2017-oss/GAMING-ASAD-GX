@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gaming ASAD GX Script</title>
+<style>
+body {
+    background: #0d0d0d;
+    color: #00ffcc;
+    font-family: monospace;
+    text-align: center;
+    padding-top: 50px;
+}
+button {
+    background: #ff0066;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+button:hover {
+    background: #cc0055;
+}
+#output {
+    margin-top: 30px;
+    font-size: 20px;
+}
+</style>
+</head>
+<body>
+<h1>Gaming ASAD GX Script</h1>
+<p>Izaberi opciju:</p>
+<button onclick="startGame()">Start Game</button>
+<button onclick="showStats()">Show Stats</button>
+<button onclick="resetGame()"
